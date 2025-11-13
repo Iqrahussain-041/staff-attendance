@@ -1,0 +1,44 @@
+{
+  "employees": [
+    {
+      "id": "emp001",
+      "name": "John Doe",
+      "uniqueLink": "john-doe",
+      "password": "password123",
+      "email": "john@company.com",
+      "designation": "Developer",
+      "jobStartTime": "17:00",
+      "jobEndTime": "23:00"
+    },
+    {
+      "id": "emp002",
+      "name": "Jane Smith",
+      "uniqueLink": "jane-smith",
+      "password": "password123",
+      "email": "jane@company.com",
+      "designation": "Designer",
+      "jobStartTime": "17:00",
+      "jobEndTime": "23:00"
+    },
+    {
+      "id": "emp003",
+      "name": "iqra",
+      "uniqueLink": "iqrah",
+      "password": "1234",
+      "email": "jhruhg@gjhb",
+      "designation": "Employee",
+      "jobStartTime": "17:00",
+      "jobEndTime": "23:00"
+    },
+    {
+      "id": "c9d0cf26-0fe8-4ad3-b750-38ebf8e3789f",
+      "name": "sami",
+      "uniqueLink": "sami",
+      "password": "12345",
+      "email": "m.samiwaseem1234@gmail.com",
+      "designation": "Employee",
+      "jobStartTime": "17:00",
+      "jobEndTime": "23:00"
+    }
+  ]
+}
