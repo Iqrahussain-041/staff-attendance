@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { Employee } from '@/lib/types';
+import { isWithinCheckInWindow, isCheckoutAllowed } from '@/lib/timeUtils';
 
 interface ClockInOutProps {
   employee: Employee;

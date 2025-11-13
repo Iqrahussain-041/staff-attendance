@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { getAttendance, getAttendanceByEmployeeAndDate, upsertAttendance, getEmployeeById } from '@/lib/dataUtils';
-import { formatDate, formatTime, isLate } from '@/lib/calculations';
+import { formatDate, formatTime, isLate, isWithinCheckInWindow, isCheckoutAllowed } from '@/lib/timeUtils';
 import { Attendance } from '@/lib/types';
 
 export async function GET(request: NextRequest) {
